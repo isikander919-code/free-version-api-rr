@@ -1,15 +1,4 @@
-<<<<<<< HEAD
 fastapi
 uvicorn
-numpy
-pandas
-scikit-learn
 pydantic
-=======
-fastapi
-uvicorn
-numpy
-pandas
-scikit-learn
-pydantic
->>>>>>> 5092a364f1ea1c5ff4661934cf07539f5505327d
+requests
