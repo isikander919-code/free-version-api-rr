@@ -1,4 +1,6 @@
 fastapi
 uvicorn
+numpy
+pandas
 pydantic
-requests
+scikit-learn
